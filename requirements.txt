@@ -81,3 +81,8 @@ wcwidth==0.6.0
 widgetsnbextension==4.0.15
 xgboost==3.2.0
 xyzservices==2025.11.0
+streamlit
+pandas
+xgboost
+scikit-learn
+yfinance
